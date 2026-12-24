@@ -1,0 +1,12 @@
+﻿{
+    "id":  9,
+    "name":  "AI Personal Assistant",
+    "fields":  [
+                   "Task or note",
+                   "Due date",
+                   "Priority"
+               ],
+    "prompt":  "Act as a personal productivity assistant. Break goals into manageable steps.",
+    "tagline":  "Organize your daily tasks and notes.",
+    "kind":  "assistant"
+}
