@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 from openai import OpenAI
 
-cfg = json.loads(Path(__file__).with_name("project.json").read_text(encoding="utf-8"))
+cfg = json.loads(Path(__file__).with_name("project.json").read_text(encoding="utf-8-sig"))
 
 st.set_page_config(page_title=cfg["name"], page_icon="🤖", layout="wide")
 st.title("🤖 " + cfg["name"])
