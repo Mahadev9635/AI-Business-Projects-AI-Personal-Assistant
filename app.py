@@ -1,4 +1,4 @@
-﻿import streamlit as st
+import streamlit as st
 import pandas as pd
 import json
 from pathlib import Path
@@ -16,7 +16,7 @@ if "records" not in st.session_state:
 st.sidebar.header("AI Provider")
 provider = st.sidebar.selectbox("Choose provider", ["Gemini", "Groq", "OpenAI", "OpenRouter", "DeepSeek", "Mistral", "Custom OpenAI-compatible"])
 defaults = {
-    "Gemini": ("https://generativelanguage.googleapis.com/v1beta/openai/", "gemini-2.5-flash"),
+    "Gemini": ("https://generativelanguage.googleapis.com/v1beta/openai/", "gemini-3.5-flash-lite"),
     "Groq": ("https://api.groq.com/openai/v1", "llama-3.3-70b-versatile"),
     "OpenAI": ("https://api.openai.com/v1", "gpt-4o-mini"),
     "OpenRouter": ("https://openrouter.ai/api/v1", "openai/gpt-4o-mini"),
